@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+/regenerated*.gz
+/new_basis/
+/output/
+.env
+.env.*

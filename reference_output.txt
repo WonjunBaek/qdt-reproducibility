@@ -1,0 +1,486 @@
+Starting variation.py --centers
+t = 0.0001 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0003 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0005 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0007 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0009 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0011 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0013 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0015 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0017 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0019 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0021 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0023 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0025 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0027 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0029 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0031 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0033 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0035 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0037 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0039 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0041 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0043 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0045 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0047 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0049 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0051 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0053 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0055 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0057 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0059 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0061 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0063 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0065 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0067 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0069 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0071 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0073 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0075 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0077 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0079 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0081 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0083 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0085 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0087 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0089 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0091 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0093 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0095 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0097 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0099 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0101 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0103 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0105 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0107 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0109 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0111 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0113 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0115 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0117 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0119 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0121 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0123 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0125 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0127 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0129 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0131 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0133 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0135 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0137 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0139 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0141 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0143 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0145 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0147 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0149 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0151 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0153 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0155 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0157 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0159 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0161 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0163 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0165 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0167 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0169 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0171 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0173 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0175 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0177 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0179 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0181 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0183 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0185 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0187 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0189 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0191 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0193 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0195 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0197 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0199 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0201 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0203 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0205 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0207 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0209 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0211 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0213 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0215 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0217 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0219 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0221 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0223 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0225 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0227 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0229 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0231 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0233 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0235 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0237 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0239 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0241 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0243 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0245 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0247 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0249 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0251 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0253 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0255 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0257 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0259 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0261 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0263 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0265 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0267 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0269 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0271 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0273 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0275 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0277 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0279 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0281 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0283 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0285 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0287 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0289 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0291 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0293 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0295 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0297 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0299 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0301 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0303 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0305 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0307 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0309 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0311 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0313 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0315 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0317 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0319 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0321 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0323 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0325 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0327 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0329 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0331 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0333 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0335 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0337 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0339 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0341 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0343 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0345 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0347 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0349 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0351 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0353 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0355 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0357 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0359 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0361 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0363 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0365 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0367 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0369 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0371 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0373 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0375 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0377 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0379 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0381 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0383 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0385 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0387 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0389 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0391 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0393 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0395 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0397 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0399 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0401 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0403 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0405 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0407 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0409 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0411 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0413 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0415 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0417 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0419 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0421 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0423 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0425 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0427 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0429 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0431 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0433 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0435 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0437 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0439 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0441 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0443 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0445 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0447 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0449 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0451 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0453 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0455 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0457 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0459 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0461 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0463 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0465 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0467 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0469 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0471 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0473 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0475 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0477 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0479 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0481 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0483 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0485 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0487 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0489 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0491 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0493 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0495 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0497 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0499 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0501 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0503 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0505 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0507 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0509 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0511 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0513 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0515 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0517 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0519 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0521 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0523 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0525 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0527 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0529 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0531 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0533 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0535 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0537 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0539 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0541 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0543 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0545 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0547 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0549 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0551 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0553 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0555 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0557 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0559 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0561 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0563 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0565 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0567 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0569 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0571 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0573 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0575 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0577 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0579 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0581 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0583 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0585 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0587 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0589 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0591 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0593 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0595 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0597 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0599 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0601 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0603 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0605 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0607 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0609 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0611 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0613 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0615 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0617 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0619 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0621 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0623 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0625 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0627 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0629 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0631 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0633 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0635 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0637 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0639 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0641 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0643 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0645 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0647 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0649 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0651 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0653 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0655 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0657 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0659 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0661 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0663 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0665 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0667 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0669 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0671 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0673 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0675 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0677 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0679 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0681 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0683 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0685 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0687 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0689 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0691 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0693 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0695 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0697 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0699 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0701 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0703 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0705 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0707 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0709 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0711 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0713 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0715 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0717 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0719 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0721 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0723 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0725 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0727 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0729 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0731 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0733 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0735 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0737 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0739 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0741 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0743 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0745 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0747 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0749 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.0001 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.015 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.035 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.046 upper branch = False ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.046 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.05 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.065 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+t = 0.075 upper branch = True ranks 8/8/8, prior rank 4, intertwiner rank 36, Choi and risk checks passed
+Passed variation.py --centers
+Starting half_rank.py
+Verified cells through 25
+Verified cells through 50
+Verified cells through 75
+Verified cells through 100
+Verified cells through 125
+Verified cells through 150
+Verified cells through 175
+Verified cells through 200
+Verified cells through 225
+Cells 0 to 229 passed.
+max ||M||, eta/r, Z, min m+, m-, md (diagnostic decimals)
+132.60223 0.0040474335 0.47244103 0.11621904 0.11549249 0.020121192
+Verified cells through 250
+Verified cells through 275
+Verified cells through 300
+Verified cells through 325
+Verified cells through 350
+Verified cells through 375
+Cells 230 to 374 passed.
+max ||M||, eta/r, Z, min m+, m-, md (diagnostic decimals)
+417.39249 0.012737878 0.63242255 0.068626413 0.067746464 0.0065695164
+All 375 cells certified.
+Passed half_rank.py
+Starting threshold.py
+r = 6, four effects, binary mixture and scalar commutant verified
+r = 8 k = 4 ranks [4, 4, 4, 2] masses 316/135 64/27 268/135 176/135
+Residual upper bounds 3.0631859261212285e-11 2.7613831111977314e-11 ell = 945/88
+Lower bounds (display only) 0.025993922103210877 0.009244705065731999 6.947885220668244e-07
+Gap bound from the printed inputs 6.943308077985511e-07 > 6.94e-07
+r = 16 k = 3 ranks [8, 8, 8] masses 27/4 6 13/4
+Residual upper bounds 1.0189556971127233e-10 1.1034373414986476e-10 ell = 96/13
+Lower bounds (display only) 0.14537144748537878 0.0008158478658269569 6.382612652045023e-07
+Gap bound from the printed inputs 6.382177572047698e-07 > 6.38e-07
+Passed threshold.py
+Starting depolarization.py
+Open parameter ranges: block weights, contrasts and strict slack bound verified
+Exact 8D example: forced traces [6/5, 6/5, 8/15, 8/15, 8/15] raw optimum 9/70
+Normalized minimax risk 1/4 - sqrt(7)/160
+Symbolic total-variation identity and four vanishing limits verified
+TV tests for 2800 signal/POVM cases, largest identity error 1.4137996329210978e-16
+Passed depolarization.py
+Starting hierarchy.py
+54 rational null-vector tests passed
+Exact rational bounds verified for 1.21, 258, 3/4 and Table I
+k 5 r 16 quantum risk 0.114071956239602 proved lower 3.10077519379845e-07 symmetrized seed upper 5.768356019186637e-05
+k 5 r 16 quantum risk 0.1142771437137714 proved lower 1.2403100775193799e-08 symmetrized seed upper 2.2971308843885317e-06
+k 13 r 768 quantum risk 0.04010339937542861 proved lower 1.7642098280601106e-08 symmetrized seed upper 2.605670008058895e-06
+k 13 r 768 quantum risk 0.040132553403734714 proved lower 7.056839312240441e-10 symmetrized seed upper 1.0440739319856392e-07
+Passed hierarchy.py
+Starting trine.py
+q=4: trine compression derivative error 1.367880253511089e-09 symmetric map rank 36/36, least singular value 0.7748512085348267
+q=4: scalar complex commutant and injective supported sum
+q = 4 projector change 0.16380872298133303 balancing shift 1.6640847648571665e-09
+q = 144 projector change 0.00012621527859064399 balancing shift 1.2039182896255658e-22
+n = 12 Choi perturbation bound 6.322651386548654e-06 margin 1.3020833333333334e-05
+Passed trine.py
+Starting apparatus.py
+IC r=2, real detector dimension=3, error=2.22e-16
+IC r=3, real detector dimension=5, error=2.5e-16
+IC r=4, real detector dimension=7, error=2.22e-16
+Tree k=9, depth=4, singular=13, error=7.77e-16
+Tree k=11, depth=4, singular=14, error=9.08e-16
+Compatibility leakage=3.75228e-16, worst-case TV to seed=3.90316e-16
+Compatibility leakage=6e-05, worst-case TV to seed=1.1208e-05
+Compatibility leakage=0.921061, worst-case TV to seed=0.190211
+Compatibility leakage=1, worst-case TV to seed=0.272727
+One reset k=5, b=0.1, orthogonality=1.55e-15, error=1.33e-15
+One reset k=5, b=0.02, orthogonality=1.22e-15, error=1.34e-15
+One reset k=13, b=0.1, orthogonality=8.66e-15, error=9.66e-15
+One reset k=13, b=0.02, orthogonality=1.13e-14, error=1.15e-14
+Passed apparatus.py
+Starting leakage.py
+Moving-frame lift and input-rotation control passed.
+Channel direction unitary
+tau 0.001 aligned leakage/tau 9.914836481770406 sqrt(symmetrized excess)/tau 0.1718531476593963
+tau 0.0001 aligned leakage/tau 9.898244295306775 sqrt(symmetrized excess)/tau 0.17181224958588442
+tau 1e-05 aligned leakage/tau 9.896613600569097 sqrt(symmetrized excess)/tau 0.17180817292318734
+tau 1e-06 aligned leakage/tau 9.896450558870306 sqrt(symmetrized excess)/tau 0.17180776213966809
+Channel direction paired unital
+tau 0.001 aligned leakage/tau 4.020684869939113 sqrt(symmetrized excess)/tau 0.10980739842366465
+tau 0.0001 aligned leakage/tau 4.019253532855753 sqrt(symmetrized excess)/tau 0.10979252258237512
+tau 1e-05 aligned leakage/tau 4.019107666440693 sqrt(symmetrized excess)/tau 0.10979097651266047
+tau 1e-06 aligned leakage/tau 4.019092846434188 sqrt(symmetrized excess)/tau 0.10979081610128458
+Aligned dilation and square-root bounds passed for 288 settings.
+Passed leakage.py
+Starting gap5.py
+Cholesky residual bound 1.209575187120356e-06 lambda^2 > 0.00486
+Global minimax gap above 2.80e-5 by the projected compression bound.
+Fixed-basis SDP excess (display only) 5.1965298589501304e-05 5.196541904664849e-05
+Global minimax gap below 5.19655e-5 by the feasible symmetrized seed.
+Passed gap5.py
+Starting dimensions.py
+Four Clifford generators: unitary conversion and scalar commutant verified.
+Three actions in dimension six: positivity, cycle product and support rank 27 verified.
+Tetrahedron: rank-one effects, completeness and linear independence verified.
+Passed dimensions.py
+Starting normal_bound.py
+Eight-dimensional reference tuple: 72 positive leading minors, mu_sharp > 1/128.
+Passed normal_bound.py
+All eleven checks passed.
