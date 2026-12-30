@@ -48,7 +48,7 @@ Requirements and installation
 
   Keep Python assertions enabled. The checks run offline after installation.
   They require no external data or quantum hardware. For up to three
-  concurrent checks, add --jobs 3 to the second command. The order of the
+  concurrent checks, run python checks/verify.py --jobs 3. The order of the
   printed results can change in this mode. The default is sequential.
   A sequential reference run took about two minutes in the test environment.
   Runtime depends on hardware and concurrent load. reference_output.txt
