@@ -2,7 +2,9 @@
 
 [**R6 on Zenodo**](https://doi.org/10.5281/zenodo.25874547) · [Archived GitHub revision](https://github.com/WonjunBaek/qdt-reproducibility/tree/8bfe861043e06d075c0c6d5c91ad3962227a4e72) · [Citation](CITATION.cff) · [Licenses](LICENSE-DATA.md)
 
-The verification package contains integer certificates, Python checks, figure coordinates and reference results. The R6 additions reproduce Tables S4, S5 and S7 and test the first variations in the optional Appendix C.
+The verification package contains integer certificates, Python checks, figure coordinates and reference results. The R6 additions reproduce Tables S4, S5 and S7.
+
+**Note for readers.** The submitted manuscript contains only Appendices A and B. The optional Appendix C calculations from the extended version are provided separately in `checks/allcounts.py`.
 
 ## Cite this release
 
@@ -58,7 +60,7 @@ The reference environment used Python 3.12.16, NumPy 2.3.5, SymPy 1.14.0 and mpm
 | Appendix B 4 and S4 | `python checks/normal_bound.py` | Exact test of 72 leading principal minors for the reference tuple. |
 | Tables S4 and S5 | `python checks/s4_alignment.py` | Use frozen inputs, test the polar alignment and minimize over common multiplicity conjugations. |
 | Table S7 | `python checks/scaling12.py` | Estimate the normalized bounds for one paired unital channel at n = 12. |
-| Optional Appendix C | `python checks/allcounts.py` | Check scalar identities and matrix first variations at k = 3, 5, 7. |
+| Additional calculations (optional) | `python checks/allcounts.py` | Check scalar identities and matrix first variations at k = 3, 5, 7. |
 
 The figure, integrity and three R6 commands run separately from the eleven-check driver. The theorem proofs are in the article. See [the technical notes](checks/README.txt) for the certificate layout, notation, and the optional basis search.
 
@@ -72,7 +74,7 @@ The figure, integrity and three R6 commands run separately from the eleven-check
 
 The binary64 values in [checks/s4_inputs.json](checks/s4_inputs.json) freeze both the orthogonal completion of the simplex frame and the unitary used to define the two channels. Run s4_alignment.py even if the native QR signs on your platform differ from the original run. The script imports leakage.py and variation.py locally. It checks the polar factor using the effects alone, repeats the leakage evaluation using a complementary frame, and compares the output to rounded reference values. The search tolerance of 1e−9 applies to the objective under subdivision in floating point. Numerical errors are not enclosed. The search varies only a common conjugation on the two-dimensional multiplicity factor.
 
-The [n = 12 derivation](checks/scaling12.md) describes the cyclic reduction, Choi bound and the two diagnostic estimates. The optional first-variation tests check formulas in the extended version of the paper. They do not prove existence or the order of the gap.
+The [n = 12 derivation](checks/scaling12.md) describes the cyclic reduction, Choi bound and the two diagnostic estimates. The optional first-variation tests do not establish the existence or order of the gap.
 
 Reference runs are in [data/s4_reference.txt](data/s4_reference.txt), [data/scaling12_reference.txt](data/scaling12_reference.txt) and [data/allcounts_reference.txt](data/allcounts_reference.txt). The interval regeneration log is in [data/interval_regeneration.txt](data/interval_regeneration.txt).
 

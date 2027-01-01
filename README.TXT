@@ -37,7 +37,7 @@ Contents of the R6 verification archive
   checks/s4_inputs.json              Fixed QR frame and channel matrices
   checks/scaling12.py                Numerical bounds in Table S7
   checks/scaling12.md                Derivation of the n = 12 test
-  checks/allcounts.py                Optional Appendix C algebra check
+  checks/allcounts.py                Extra calculations from Appendix C of the extended version (omitted from the submitted manuscript)
   data/*_reference.txt               Three additional reference runs
   data/interval_regeneration.txt     Fresh interval verification log
   data/original_SHA256SUMS.txt       Manifest from the public snapshot
