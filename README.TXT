@@ -13,7 +13,7 @@ Documentation
   .gitattributes                     Preserve LF text and binary gzip data
   .gitignore                         Exclude local test environments and outputs
 
-Contents of the electronic companion
+Contents of the R6 verification archive
   README.TXT                         This description and instructions
   checks/README.txt                  Test details and certificate format
   checks/requirements.txt            Python dependencies
@@ -33,7 +33,15 @@ Contents of the electronic companion
   checks/apparatus.py                Ancillary space and sequential readout
   checks/trine.py                    Derivatives and complementary effects
   reference_output.txt               Complete output from a reference run
-  SHA256SUMS                         SHA-256 digests of the other files
+  checks/s4_alignment.py             Reproduce Tables S4 and S5
+  checks/s4_inputs.json              Fixed QR frame and channel matrices
+  checks/scaling12.py                Numerical bounds in Table S7
+  checks/scaling12.md                Derivation of the n = 12 test
+  checks/allcounts.py                Optional Appendix C algebra check
+  data/*_reference.txt               Three additional reference runs
+  data/interval_regeneration.txt     Fresh interval verification log
+  data/original_SHA256SUMS.txt       Manifest from the public snapshot
+  SHA256SUMS                         SHA-256 digests of the R6 files
 
 Requirements and installation
   A 64-bit Python environment with NumPy and SymPy and several GB of free
@@ -45,6 +53,9 @@ Requirements and installation
       python -m pip install -r checks/requirements.txt
       python checks/figure_data.py
       python checks/verify.py
+      python checks/s4_alignment.py
+      python checks/scaling12.py
+      python checks/allcounts.py
 
   Keep Python assertions enabled. The checks run offline after installation.
   They require no external data or quantum hardware. For up to three
@@ -55,7 +66,7 @@ Requirements and installation
   records that run in order. The optional basis search is separate.
 
 Interpretation
-  Successful completion ends with "All eleven checks passed." Exact tests
+  The original driver ends with "All eleven checks passed." Exact tests
   use integer or rational arithmetic for acceptance. Floating-point values,
   including the entries of Table S4, can vary with the numerical libraries.
   The 375 interval checks and the 383 pointwise runs have different roles.
@@ -77,3 +88,7 @@ Interpretation
   On systems with sha256sum, verify the extracted files with
       sha256sum -c SHA256SUMS
 
+
+The public snapshot contains the core scripts and certificate inputs.
+https://github.com/WonjunBaek/qdt-reproducibility/tree/42574fb579e9ab049261a7784fa6be348bff39fd
+Use this archive for the additional checks above.

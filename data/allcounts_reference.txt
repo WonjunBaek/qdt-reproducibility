@@ -1,0 +1,5 @@
+Exact scalar identities passed.
+k=3 q=2 p=4 r=16 max residual=1.290e-15
+k=5 q=1 p=4 r=16 max residual=1.097e-15
+k=7 q=2 p=12 r=768 max residual=1.204e-14
+All first-variation checks passed.

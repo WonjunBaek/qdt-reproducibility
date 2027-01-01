@@ -1,0 +1,22 @@
+Verified cells through 25
+Verified cells through 50
+Verified cells through 75
+Verified cells through 100
+Verified cells through 125
+Verified cells through 150
+Verified cells through 175
+Verified cells through 200
+Verified cells through 225
+Cells 0 to 229 passed.
+max ||M||, eta/r, Z, min m+, m-, md (diagnostic decimals)
+132.60223 0.0040474335 0.47244103 0.11621904 0.11549249 0.020121192
+Verified cells through 250
+Verified cells through 275
+Verified cells through 300
+Verified cells through 325
+Verified cells through 350
+Verified cells through 375
+Cells 230 to 374 passed.
+max ||M||, eta/r, Z, min m+, m-, md (diagnostic decimals)
+417.39249 0.012737878 0.63242255 0.068626413 0.067746464 0.0065695164
+All 375 cells certified.

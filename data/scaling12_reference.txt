@@ -1,0 +1,7 @@
+Choi correction upper estimate 0.00065586051, depolarizing margin 0.00130208333
+     tau        mu/tau     low/tau^2    high/tau^2   KKT residual
+ 1.0e-02    0.00203823   7.64601e-11   3.23856e-08   3.06101e-14
+ 5.0e-03    0.00202799   7.60862e-11   3.22227e-08   2.72626e-14
+ 2.5e-03     0.0020229   7.59006e-11   3.21419e-08   2.94967e-14
+ 1.0e-03    0.00201986   7.57896e-11   3.20936e-08   2.86198e-14
+Finite n=12 bracket diagnostics passed (floating point).
