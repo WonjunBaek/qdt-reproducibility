@@ -88,7 +88,13 @@ Interpretation
   On systems with sha256sum, verify the extracted files with
       sha256sum -c SHA256SUMS
 
+Cite the R6 software release
+  Wonjun Baek (2027). Verification code and certificates for Action thresholds
+  for quantum decisions with mixtures of real measurements (R6). Zenodo.
+  https://doi.org/10.5281/zenodo.25874547
 
-The public snapshot contains the core scripts and certificate inputs.
-https://github.com/WonjunBaek/qdt-reproducibility/tree/42574fb579e9ab049261a7784fa6be348bff39fd
-Use this archive for the additional checks above.
+Archived revision including license notices
+  https://github.com/WonjunBaek/qdt-reproducibility/tree/8bfe861043e06d075c0c6d5c91ad3962227a4e72
+
+The code and its documentation use the MIT License. The data and
+certificates use CC BY 4.0. See LICENSE and LICENSE-DATA.md.

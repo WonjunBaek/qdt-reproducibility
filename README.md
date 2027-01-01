@@ -1,8 +1,16 @@
 # Action thresholds for quantum decisions with mixtures of real measurements
 
-This R6 verification archive contains the original eleven checks, integer certificates, figure coordinates, reference results and additional scripts for the revised supplement.
+[**R6 on Zenodo**](https://doi.org/10.5281/zenodo.25874547) · [Archived GitHub revision](https://github.com/WonjunBaek/qdt-reproducibility/tree/8bfe861043e06d075c0c6d5c91ad3962227a4e72) · [Citation](CITATION.cff) · [Licenses](LICENSE-DATA.md)
 
-The [public snapshot](https://github.com/WonjunBaek/qdt-reproducibility/tree/42574fb579e9ab049261a7784fa6be348bff39fd) supplies the original checks. The copy of its manifest in data/original_SHA256SUMS.txt identifies those files. All original Python files and both certificate inputs are unchanged. The root SHA256SUMS covers this R6 archive, including the updated instructions and new materials. The public snapshot predates the additional scripts for Tables S4–S5 and S7.
+The verification package contains integer certificates, Python checks, figure coordinates and reference results. The R6 additions reproduce Tables S4, S5 and S7 and test the first variations in the optional Appendix C.
+
+## Cite this release
+
+Wonjun Baek (2027). *Verification code and certificates for Action thresholds for quantum decisions with mixtures of real measurements* (Version R6) [Computer software]. Zenodo. [10.5281/zenodo.25874547](https://doi.org/10.5281/zenodo.25874547)
+
+Use the R6 DOI above to reproduce the paper. The [all-versions DOI](https://doi.org/10.5281/zenodo.25874546) follows the latest release. The [MIT License](LICENSE) covers the verification code and its documentation. The [CC BY 4.0 notice](LICENSE-DATA.md) identifies the data, certificates and reference outputs.
+
+For a copy of the archived files, download `QDT_R6_PRA_Verification.zip` and the two license notices from [Zenodo](https://zenodo.org/records/25874547). After extraction, verify the ZIP contents with `python checks/integrity.py`. The ZIP and this repository each have their own manifest because the repository includes this citation update. The verification scripts, inputs and output files are identical. The [original manifest](data/original_SHA256SUMS.txt) identifies the [pre-R6 suite](https://github.com/WonjunBaek/qdt-reproducibility/tree/42574fb579e9ab049261a7784fa6be348bff39fd).
 
 ## Locate the two certificate inputs
 

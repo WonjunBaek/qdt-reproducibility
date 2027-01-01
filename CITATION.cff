@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the archived R6 release when using this verification software or its certificates. See LICENSE-DATA.md for the scope of each license."
+type: software
+title: "Verification code and certificates for Action thresholds for quantum decisions with mixtures of real measurements"
+authors:
+  - family-names: Baek
+    given-names: Wonjun
+version: "R6"
+date-released: 2027-01-01
+doi: "10.5281/zenodo.25874547"
+url: "https://zenodo.org/records/25874547"
+repository-code: "https://github.com/WonjunBaek/qdt-reproducibility"
+commit: "8bfe861043e06d075c0c6d5c91ad3962227a4e72"
+license:
+  - MIT
+  - CC-BY-4.0
